@@ -49,7 +49,7 @@
     "league/fractal": "^0.20",
     "mcaskill/composer-exclude-files": "^4.0",
     "paragonie/sodium_compat": "^1.15",
-    "predis/predis": "^2.0.2",
+    "predis/predis": "^3.0.0",
     "ramsey/uuid": "^4.7",
     "spatie/enum": "^3.6",
     "symfony/property-access": "^v7.0.4",
